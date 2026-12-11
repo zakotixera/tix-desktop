@@ -1,0 +1,43 @@
+# Binaries, bundles, and build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.app/
+*.dmg
+*.AppImage
+*.msi
+bin/
+dist/
+build/
+
+# Test, coverage, and profile outputs
+*.test
+*.out
+*.prof
+*.pprof
+coverage.txt
+coverage.html
+
+# Go workspace override
+go.work
+go.work.sum
+
+# Optional WebView frontend dependencies and caches
+node_modules/
+.pnpm-store/
+.vite/
+frontend/dist/
+
+# Local config, secrets, and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# IDE and OS artifacts
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
